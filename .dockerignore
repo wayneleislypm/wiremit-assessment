@@ -1,0 +1,7 @@
+# Only send the application and its dependencies to the builder.
+**
+!requirements.txt
+!app/
+app/**
+!app/**/*.py
+app/**/__pycache__/
